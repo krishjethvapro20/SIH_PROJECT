@@ -1,0 +1,12 @@
+{
+  "name": "rizora_team_project",
+  "version": "1.0.0",
+  "description": "This is storing all the dependencies for the frontend",
+  "license": "ISC",
+  "author": "Thes_RizoraTeam",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
